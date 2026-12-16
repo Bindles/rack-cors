@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 rack-cors = { git = "https://github.com/Bindles/rack-cors" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
